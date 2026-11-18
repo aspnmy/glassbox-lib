@@ -1,0 +1,17 @@
+# Raw model weights are NOT stored in Git history.
+# They are shipped as compressed per-model archives in dist/*.tar.gz
+# (tracked via Git LFS) so each model can be downloaded on demand.
+
+# --- raw model directories (archived into dist/) ---
+bge-reranker-base/
+qwen3-embedding/
+qwen3-reranker-0.6b/
+qwen3-reranker-0.6b-raw/
+qwen3-reranker-onnx/
+
+# --- raw RKNN / ONNX artifacts at repo root (archived into dist/qwen3-rk.tar.gz) ---
+/qwen3-rk-*
+
+# --- scratch / local tooling ---
+.cf-test/
+.lfs-probe.json
