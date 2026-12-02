@@ -1,13 +1,18 @@
+# 注意：以下目录规则一律锚定到仓库根（前缀 /），
+# 否则会误伤 models/qwen3-embedding/ 这类「按 HF 结构组织的分发目录」。
+# models/ 下的文件是给 core/install.py:download_model() 直接拼接下载用的，
+# 必须能被 add 进 LFS。
+
 # Raw model weights are NOT stored in Git history.
 # They are shipped as compressed per-model archives in dist/*.tar.gz
 # (tracked via Git LFS) so each model can be downloaded on demand.
 
 # --- raw model directories (archived into dist/) ---
-bge-reranker-base/
-qwen3-embedding/
-qwen3-reranker-0.6b/
-qwen3-reranker-0.6b-raw/
-qwen3-reranker-onnx/
+/bge-reranker-base/
+/qwen3-embedding/
+/qwen3-reranker-0.6b/
+/qwen3-reranker-0.6b-raw/
+/qwen3-reranker-onnx/
 
 # --- raw RKNN / ONNX artifacts at repo root (archived into dist/qwen3-rk.tar.gz) ---
 /qwen3-rk-*
